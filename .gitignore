@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+research/data/
+research/output/trades_*.csv
